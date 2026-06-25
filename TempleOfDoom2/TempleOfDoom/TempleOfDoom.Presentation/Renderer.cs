@@ -1,4 +1,5 @@
 ﻿namespace TempleOfDoom.Presentation;
+
 using TempleOfDoom.Application;
 using TempleOfDoom.Domain;
 
@@ -7,54 +8,93 @@ public class Renderer : IGameObserver
     public void Update(GameState state)
     {
         Console.Clear();
-        if (state.IsWon) { Console.WriteLine("Gewonnen! Je hebt alle stenen."); return; }
-        if (state.IsLost) { Console.WriteLine("Game over."); return; }
+        if (state.IsWon) { Write("Gewonnen!\n", ConsoleColor.Green); return; }
+        if (state.IsLost) { Write("Game over.\n", ConsoleColor.Red); return; }
         Render(state);
     }
 
     private void Render(GameState state)
     {
         Room room = state.Player.GetCurrentRoom();
+        Temple temple = state.Temple;
         int w = room.GetWidth();
         int h = room.GetHeight();
 
-        // muur eromheen: van -1 tot en met w (resp. h)
         for (int y = -1; y <= h; y++)
         {
             for (int x = -1; x <= w; x++)
             {
                 if (x == -1 || x == w || y == -1 || y == h)
                 {
-                    Console.Write("# ");                        // muur
+                    DrawWallOrDoor(x, y, w, h, room, temple);
                 }
                 else if (x == state.Player.GetX() && y == state.Player.GetY())
                 {
-                    Console.Write("X ");                        // speler
+                    Write("X ", ConsoleColor.White);
                 }
                 else
                 {
                     Item item = room.GetItemAt(x, y);
-                    Console.Write(item != null ? SymbolFor(item) + " " : "  ");
+                    if (item != null) DrawItem(item);
+                    else Console.Write("  ");
                 }
             }
             Console.WriteLine();
         }
 
         Console.WriteLine();
-        Console.WriteLine($"Levens: {state.Player.GetLives()}   Stenen: {state.Player.GetStones()}");
-        Console.WriteLine($"Positie: ({state.Player.GetX()}, {state.Player.GetY()})  Kamer: {room.GetId()}");
+        Console.WriteLine($"Levens: {state.Player.GetLives()}   Stenen: {state.Player.GetStones()} / 5");
     }
 
-    private char SymbolFor(Item item)
+    private void DrawWallOrDoor(int x, int y, int w, int h, Room room, Temple temple)
     {
-        return item switch
+        bool isMidX = (x == w / 2);
+        bool isMidY = (y == h / 2);
+        Connection conn = null;
+        bool horizontal = true;
+
+        if (y == -1 && isMidX) { conn = temple.GetNorthConnection(room); horizontal = true; }
+        else if (y == h && isMidX) { conn = temple.GetSouthConnection(room); horizontal = true; }
+        else if (x == -1 && isMidY) { conn = temple.GetWestConnection(room); horizontal = false; }
+        else if (x == w && isMidY) { conn = temple.GetEastConnection(room); horizontal = false; }
+
+        if (conn != null)
         {
-            DisappearingBoobyTrap => '@',   // moet vóór BoobyTrap
-            BoobyTrap => 'O',
-            SankaraStone => 'S',
-            Key => 'K',
-            PressurePlate => 'T',
-            _ => '?'
-        };
+            var visitor = new DoorSymbolVisitor(horizontal);
+            conn.AcceptDoorVisitor(visitor);
+            Write(visitor.Symbol + " ", visitor.Color);
+        }
+        else
+        {
+            Write("# ", ConsoleColor.Yellow);
+        }
+    }
+
+    private void DrawItem(Item item)
+    {
+        switch (item)
+        {
+            case DisappearingBoobyTrap: Write("@ ", ConsoleColor.DarkRed); break;
+            case BoobyTrap: Write("O ", ConsoleColor.DarkRed); break;
+            case SankaraStone: Write("S ", ConsoleColor.Yellow); break;
+            case Key k: Write("K ", ColorFor(k.GetColor())); break;
+            case PressurePlate: Write("T ", ConsoleColor.Cyan); break;
+            default: Console.Write("? "); break;
+        }
+    }
+
+    private ConsoleColor ColorFor(string color) => color switch
+    {
+        "red" => ConsoleColor.Red,
+        "green" => ConsoleColor.Green,
+        "blue" => ConsoleColor.Blue,
+        _ => ConsoleColor.White
+    };
+
+    private void Write(string text, ConsoleColor color)
+    {
+        Console.ForegroundColor = color;
+        Console.Write(text);
+        Console.ResetColor();
     }
 }

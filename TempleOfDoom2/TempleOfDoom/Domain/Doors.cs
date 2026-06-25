@@ -2,11 +2,17 @@
 
 public class ColoredDoor : DoorDecorator
 {
-    private string _color;
+    public string _color { get; }
     public ColoredDoor(IDoor wrappee, string color) : base(wrappee) => _color = color;
 
     public override bool CanPass(Player player, Room from) =>
         player.HasKey(_color) && base.CanPass(player, from);
+
+    public override void Accept(IDoorVisitor v)
+    {
+        v.VisitColored(this);
+        _wrappee.Accept(v);
+    }
 }
 
 public class ToggleDoor : DoorDecorator
@@ -19,6 +25,12 @@ public class ToggleDoor : DoorDecorator
     {
         _open = !_open;
         base.Toggle();
+    }
+
+    public override void Accept(IDoorVisitor v)
+    {
+        v.VisitToggle(this);
+        _wrappee.Accept(v);
     }
 }
 
@@ -33,6 +45,12 @@ public class ClosingGate : DoorDecorator
         _passed = true;
         base.OnPass();
     }
+
+    public override void Accept(IDoorVisitor v)
+    {
+        v.VisitClosingGate(this);
+        _wrappee.Accept(v);
+    }
 }
 
 public class OpenOnOddDoor : DoorDecorator
@@ -41,6 +59,12 @@ public class OpenOnOddDoor : DoorDecorator
 
     public override bool CanPass(Player player, Room from) =>
         player.GetLives() % 2 != 0 && base.CanPass(player, from);
+
+    public override void Accept(IDoorVisitor v)
+    {
+        v.VisitOpenOnOdd(this);
+        _wrappee.Accept(v);
+    }
 }
 
 public class OpenOnStonesDoor : DoorDecorator
@@ -52,5 +76,11 @@ public class OpenOnStonesDoor : DoorDecorator
     {
         int stonesInRoom = from.CountStones();
         return stonesInRoom == _noOfStones && base.CanPass(player, from);
+    }
+
+    public override void Accept(IDoorVisitor v)
+    {
+        v.VisitOpenOnStones(this);
+        _wrappee.Accept(v);
     }
 }

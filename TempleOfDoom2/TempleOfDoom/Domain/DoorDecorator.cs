@@ -10,4 +10,5 @@ public abstract class DoorDecorator : IDoor
     public virtual bool IsOpen() => _wrappee.IsOpen();
     public virtual void OnPass() => _wrappee.OnPass();
     public virtual void Toggle() => _wrappee.Toggle();
+    public abstract void Accept(IDoorVisitor visitor);
 }

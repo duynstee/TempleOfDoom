@@ -6,4 +6,5 @@ public class BaseDoor : IDoor
     public bool IsOpen() => true;
     public void OnPass() { }
     public void Toggle() { }
+    public void Accept(IDoorVisitor visitor) => visitor.VisitBase(this);
 }

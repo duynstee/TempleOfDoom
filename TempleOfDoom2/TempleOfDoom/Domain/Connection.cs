@@ -39,4 +39,6 @@ public class Connection
     public void Pass() => _door.OnPass();
     public bool Touches(Room room) => _north == room || _east == room || _south == room || _west == room;
     public void ToggleDoor() => _door.Toggle();
+
+    public void AcceptDoorVisitor(IDoorVisitor visitor) => _door.Accept(visitor);
 }

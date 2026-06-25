@@ -30,9 +30,8 @@ public class Game
         {
             _player.SetPosition(newX, newY);
         }
-        else if (conn != null && conn.CanPass(_player, current))
+        else if (conn != null && IsAtDoorway(current, newX, newY) && conn.CanPass(_player, current))
         {
-            // we staan bij een muur-opening met een doorgang
             Room target = conn.GetTarget(current);
             conn.Pass();
             _player.SetCurrentRoom(target);
@@ -61,6 +60,15 @@ public class Game
         else if (oldNewX < 0) _player.SetPosition(target.GetWidth() - 1, midY);  // ging west -> kom rechts
         else _player.SetPosition(0, midY);                       // ging oost -> kom links
     }
+    private bool IsAtDoorway(Room room, int newX, int newY)
+    {
+        int midX = room.GetWidth() / 2;
+        int midY = room.GetHeight() / 2;
+
+        if (newY < 0 || newY >= room.GetHeight()) return newX == midX;  // noord/zuid muur: x moet midden zijn
+        if (newX < 0 || newX >= room.GetWidth()) return newY == midY;  // west/oost muur: y moet midden zijn
+        return false;
+    }
 
     private void CheckGameOver()
     {
@@ -80,7 +88,7 @@ public class Game
 
     private void NotifySubscribers()
     {
-        var state = new GameState(_player.GetCurrentRoom(), _player, _isWon, _isLost);
+        var state = new GameState(_player.GetCurrentRoom(), _player, _isWon, _isLost, _temple);
         foreach (var o in _subscribers) o.Update(state);
     }
 
@@ -91,4 +99,5 @@ public class Game
     {
         NotifySubscribers();   
     }
+
 }

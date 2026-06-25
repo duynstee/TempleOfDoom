@@ -1,0 +1,562 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.application\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|solutionrelative:templeofdoom.application\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.application\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|solutionrelative:templeofdoom.application\\director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC13A91-DCED-4932-8A22-0E6744623336}|TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.presentation\\renderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC13A91-DCED-4932-8A22-0E6744623336}|TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj|solutionrelative:templeofdoom.presentation\\renderer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC13A91-DCED-4932-8A22-0E6744623336}|TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.presentation\\doorsymbolvisitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC13A91-DCED-4932-8A22-0E6744623336}|TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj|solutionrelative:templeofdoom.presentation\\doorsymbolvisitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\doors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\doors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\doordecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\doordecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\basedoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\basedoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\idoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\idoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\idoorvisitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\idoorvisitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC13A91-DCED-4932-8A22-0E6744623336}|TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.presentation\\inputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC13A91-DCED-4932-8A22-0E6744623336}|TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj|solutionrelative:templeofdoom.presentation\\inputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\temple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\temple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.application\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|solutionrelative:templeofdoom.application\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.infrastructure\\ireader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|solutionrelative:templeofdoom.infrastructure\\ireader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\boobytrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\boobytrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.infrastructure\\parserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|solutionrelative:templeofdoom.infrastructure\\parserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.infrastructure\\xmlparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|solutionrelative:templeofdoom.infrastructure\\xmlparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.infrastructure\\jsonparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|solutionrelative:templeofdoom.infrastructure\\jsonparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.infrastructure\\iparserstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|solutionrelative:templeofdoom.infrastructure\\iparserstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.infrastructure\\filereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|solutionrelative:templeofdoom.infrastructure\\filereader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC13A91-DCED-4932-8A22-0E6744623336}|TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.presentation\\templeapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC13A91-DCED-4932-8A22-0E6744623336}|TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj|solutionrelative:templeofdoom.presentation\\templeapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\itemplebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\itemplebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}|TempleOfDoom\\TempleOfDoom.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}|TempleOfDoom\\TempleOfDoom.csproj|solutionrelative:templeofdoom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}|TempleOfDoom\\TempleOfDoom.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom\\templeofdoom.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}|TempleOfDoom\\TempleOfDoom.csproj|solutionrelative:templeofdoom\\templeofdoom.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.application\\templeofdoom.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|solutionrelative:templeofdoom.application\\templeofdoom.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\templebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\templebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.infrastructure\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D710811-640E-4DBE-992A-A5A0F357502A}|TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj|solutionrelative:templeofdoom.infrastructure\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\templeofdoom.application\\igameobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}|TempleOfDoom.Application\\TempleOfDoom.Application.csproj|solutionrelative:templeofdoom.application\\igameobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|c:\\users\\olaf\\documents\\github\\templeofdoom\\templeofdoom2\\templeofdoom\\domain\\templeofdoom.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}|Domain\\TempleOfDoom.Domain.csproj|solutionrelative:domain\\templeofdoom.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doors.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Doors.cs",
+              "RelativeDocumentMoniker": "Domain\\Doors.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Doors.cs",
+              "RelativeToolTip": "Domain\\Doors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T16:26:56.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDoor.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\IDoor.cs",
+              "RelativeDocumentMoniker": "Domain\\IDoor.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\IDoor.cs",
+              "RelativeToolTip": "Domain\\IDoor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseDoor.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\BaseDoor.cs",
+              "RelativeDocumentMoniker": "Domain\\BaseDoor.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\BaseDoor.cs",
+              "RelativeToolTip": "Domain\\BaseDoor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoorDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\DoorDecorator.cs",
+              "RelativeDocumentMoniker": "Domain\\DoorDecorator.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\DoorDecorator.cs",
+              "RelativeToolTip": "Domain\\DoorDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Connection.cs",
+              "RelativeDocumentMoniker": "Domain\\Connection.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Connection.cs",
+              "RelativeToolTip": "Domain\\Connection.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCoAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Renderer.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\Renderer.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Presentation\\Renderer.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\Renderer.cs",
+              "RelativeToolTip": "TempleOfDoom.Presentation\\Renderer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Director.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\Director.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Application\\Director.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\Director.cs",
+              "RelativeToolTip": "TempleOfDoom.Application\\Director.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\Game.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Application\\Game.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\Game.cs",
+              "RelativeToolTip": "TempleOfDoom.Application\\Game.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoorSymbolVisitor.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\DoorSymbolVisitor.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Presentation\\DoorSymbolVisitor.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\DoorSymbolVisitor.cs",
+              "RelativeToolTip": "TempleOfDoom.Presentation\\DoorSymbolVisitor.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvxQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T16:31:09.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IDoorVisitor.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\IDoorVisitor.cs",
+              "RelativeDocumentMoniker": "Domain\\IDoorVisitor.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\IDoorVisitor.cs",
+              "RelativeToolTip": "Domain\\IDoorVisitor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T16:22:26.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\GameState.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Application\\GameState.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\GameState.cs",
+              "RelativeToolTip": "TempleOfDoom.Application\\GameState.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IReader.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\IReader.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Infrastructure\\IReader.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\IReader.cs",
+              "RelativeToolTip": "TempleOfDoom.Infrastructure\\IReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Temple.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Temple.cs",
+              "RelativeDocumentMoniker": "Domain\\Temple.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Temple.cs",
+              "RelativeToolTip": "Domain\\Temple.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wCAAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InputHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\InputHandler.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Presentation\\InputHandler.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\InputHandler.cs",
+              "RelativeToolTip": "TempleOfDoom.Presentation\\InputHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BoobyTrap.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\BoobyTrap.cs",
+              "RelativeDocumentMoniker": "Domain\\BoobyTrap.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\BoobyTrap.cs",
+              "RelativeToolTip": "Domain\\BoobyTrap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Item.cs",
+              "RelativeDocumentMoniker": "Domain\\Item.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Item.cs",
+              "RelativeToolTip": "Domain\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileReader.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\FileReader.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Infrastructure\\FileReader.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\FileReader.cs",
+              "RelativeToolTip": "TempleOfDoom.Infrastructure\\FileReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IParserStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\IParserStrategy.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Infrastructure\\IParserStrategy.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\IParserStrategy.cs",
+              "RelativeToolTip": "TempleOfDoom.Infrastructure\\IParserStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Direction.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Direction.cs",
+              "RelativeDocumentMoniker": "Domain\\Direction.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Direction.cs",
+              "RelativeToolTip": "Domain\\Direction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JSONParser.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\JSONParser.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Infrastructure\\JSONParser.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\JSONParser.cs",
+              "RelativeToolTip": "TempleOfDoom.Infrastructure\\JSONParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ParserFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\ParserFactory.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Infrastructure\\ParserFactory.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\ParserFactory.cs",
+              "RelativeToolTip": "TempleOfDoom.Infrastructure\\ParserFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "XMLParser.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\XMLParser.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Infrastructure\\XMLParser.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\XMLParser.cs",
+              "RelativeToolTip": "TempleOfDoom.Infrastructure\\XMLParser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TempleOfDoom.csproj",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj",
+              "RelativeDocumentMoniker": "TempleOfDoom\\TempleOfDoom.csproj",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj",
+              "RelativeToolTip": "TempleOfDoom\\TempleOfDoom.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-25T12:31:03.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TempleApp.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleApp.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Presentation\\TempleApp.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleApp.cs",
+              "RelativeToolTip": "TempleOfDoom.Presentation\\TempleApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Player.cs",
+              "RelativeDocumentMoniker": "Domain\\Player.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Player.cs",
+              "RelativeToolTip": "Domain\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Room.cs",
+              "RelativeDocumentMoniker": "Domain\\Room.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\Room.cs",
+              "RelativeToolTip": "Domain\\Room.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ITempleBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\ITempleBuilder.cs",
+              "RelativeDocumentMoniker": "Domain\\ITempleBuilder.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\ITempleBuilder.cs",
+              "RelativeToolTip": "Domain\\ITempleBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TempleBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleBuilder.cs",
+              "RelativeDocumentMoniker": "Domain\\TempleBuilder.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleBuilder.cs",
+              "RelativeToolTip": "Domain\\TempleBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\Program.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom\\Program.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\Program.cs",
+              "RelativeToolTip": "TempleOfDoom\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\Dtos.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Infrastructure\\Dtos.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\Dtos.cs",
+              "RelativeToolTip": "TempleOfDoom.Infrastructure\\Dtos.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAywDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TempleOfDoom.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj",
+              "RelativeDocumentMoniker": "TempleOfDoom.Application\\TempleOfDoom.Application.csproj",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj",
+              "RelativeToolTip": "TempleOfDoom.Application\\TempleOfDoom.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-25T12:31:03.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IGameObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\IGameObserver.cs",
+              "RelativeDocumentMoniker": "TempleOfDoom.Application\\IGameObserver.cs",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\IGameObserver.cs",
+              "RelativeToolTip": "TempleOfDoom.Application\\IGameObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T12:31:03.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TempleOfDoom.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\TempleOfDoom.Domain.csproj",
+              "ToolTip": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj",
+              "RelativeToolTip": "Domain\\TempleOfDoom.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-25T12:31:03.969Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

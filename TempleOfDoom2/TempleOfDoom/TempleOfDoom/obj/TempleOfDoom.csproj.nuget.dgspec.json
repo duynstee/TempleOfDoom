@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj": {}
+    "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj": {}
   },
   "projects": {
-    "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj": {
+    "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj",
         "projectName": "TempleOfDoom.Domain",
-        "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj",
-        "packagesPath": "C:\\Users\\olafd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\Domain\\obj\\",
+        "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj",
+        "packagesPath": "C:\\Users\\Olaf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\olafd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Olaf\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -30,6 +30,7 @@
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -44,10 +45,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -65,24 +67,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj": {
+    "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj",
+        "projectUniqueName": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj",
         "projectName": "TempleOfDoom.Application",
-        "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj",
-        "packagesPath": "C:\\Users\\olafd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Application\\obj\\",
+        "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj",
+        "packagesPath": "C:\\Users\\Olaf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\olafd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Olaf\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -95,13 +97,14 @@
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj": {
-                "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj"
+              "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj": {
+                "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\Domain\\TempleOfDoom.Domain.csproj"
               },
-              "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj"
+              "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj"
               }
             }
           }
@@ -116,10 +119,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -137,24 +141,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj": {
+    "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj",
         "projectName": "TempleOfDoom.Infrastructure",
-        "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\olafd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Infrastructure\\obj\\",
+        "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\TempleOfDoom.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Olaf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\olafd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Olaf\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -167,6 +171,7 @@
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -181,10 +186,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -202,24 +208,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj": {
+    "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj",
+        "projectUniqueName": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj",
         "projectName": "TempleOfDoom.Presentation",
-        "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj",
-        "packagesPath": "C:\\Users\\olafd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Presentation\\obj\\",
+        "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj",
+        "packagesPath": "C:\\Users\\Olaf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\olafd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Olaf\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -232,10 +238,11 @@
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj": {
-                "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj"
+              "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj": {
+                "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Application\\TempleOfDoom.Application.csproj"
               }
             }
           }
@@ -250,10 +257,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -271,24 +279,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj": {
+    "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj",
+        "projectUniqueName": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj",
         "projectName": "TempleOfDoom",
-        "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj",
-        "packagesPath": "C:\\Users\\olafd\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom\\obj\\",
+        "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj",
+        "packagesPath": "C:\\Users\\Olaf\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\olafd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Olaf\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -301,10 +309,11 @@
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj": {
-                "projectPath": "C:\\Users\\olafd\\Documents\\GitHub\\meso-project-2025-2026-olivierbalk_olafduynstee\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj"
+              "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj": {
+                "projectPath": "C:\\Users\\Olaf\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom2\\TempleOfDoom\\TempleOfDoom.Presentation\\TempleOfDoom.Presentation.csproj"
               }
             }
           }
@@ -319,10 +328,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -340,7 +350,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

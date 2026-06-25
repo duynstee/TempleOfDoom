@@ -6,4 +6,5 @@ public interface IDoor
     bool IsOpen();
     void OnPass();
     void Toggle();
+    void Accept(IDoorVisitor visitor);
 }

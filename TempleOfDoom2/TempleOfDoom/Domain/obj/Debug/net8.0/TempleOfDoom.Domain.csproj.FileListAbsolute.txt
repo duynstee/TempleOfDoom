@@ -9,3 +9,15 @@ C:\Users\olafd\Documents\GitHub\meso-project-2025-2026-olivierbalk_olafduynstee\
 C:\Users\olafd\Documents\GitHub\meso-project-2025-2026-olivierbalk_olafduynstee\TempleOfDoom\Domain\obj\Debug\net8.0\refint\TempleOfDoom.Domain.dll
 C:\Users\olafd\Documents\GitHub\meso-project-2025-2026-olivierbalk_olafduynstee\TempleOfDoom\Domain\obj\Debug\net8.0\TempleOfDoom.Domain.pdb
 C:\Users\olafd\Documents\GitHub\meso-project-2025-2026-olivierbalk_olafduynstee\TempleOfDoom\Domain\obj\Debug\net8.0\ref\TempleOfDoom.Domain.dll
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\bin\Debug\net8.0\TempleOfDoom.Domain.deps.json
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\bin\Debug\net8.0\TempleOfDoom.Domain.dll
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\bin\Debug\net8.0\TempleOfDoom.Domain.pdb
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\TempleOfDoom.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\TempleOfDoom.Domain.AssemblyInfoInputs.cache
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\TempleOfDoom.Domain.AssemblyInfo.cs
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\TempleOfDoom.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\TempleOfDoom.Domain.sourcelink.json
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\TempleOfDoom.Domain.dll
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\refint\TempleOfDoom.Domain.dll
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\TempleOfDoom.Domain.pdb
+C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\Domain\obj\Debug\net8.0\ref\TempleOfDoom.Domain.dll

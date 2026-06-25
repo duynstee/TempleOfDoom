@@ -26,4 +26,9 @@ public class Temple
         foreach (var c in _connections)
             if (c.Touches(room)) c.ToggleDoor();
     }
+
+    public bool HasNorthDoor(Room room) => GetNorthConnection(room) != null;
+    public bool HasSouthDoor(Room room) => GetSouthConnection(room) != null;
+    public bool HasEastDoor(Room room) => GetEastConnection(room) != null;
+    public bool HasWestDoor(Room room) => GetWestConnection(room) != null;
 }
