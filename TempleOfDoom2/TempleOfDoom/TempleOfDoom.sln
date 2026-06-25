@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempleOfDoom", "TempleOfDoom\TempleOfDoom.csproj", "{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempleOfDoom.Domain", "Domain\TempleOfDoom.Domain.csproj", "{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempleOfDoom.Application", "TempleOfDoom.Application\TempleOfDoom.Application.csproj", "{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempleOfDoom.Infrastructure", "TempleOfDoom.Infrastructure\TempleOfDoom.Infrastructure.csproj", "{6D710811-640E-4DBE-992A-A5A0F357502A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TempleOfDoom.Presentation", "TempleOfDoom.Presentation\TempleOfDoom.Presentation.csproj", "{DAC13A91-DCED-4932-8A22-0E6744623336}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F14DEC0-FC58-40DC-A027-02F3DC4A973F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AB60DE4-93E9-40A5-8EE3-402DBEE519C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FBCA3AD-C75A-45B6-B44A-E811D68BAB03}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D710811-640E-4DBE-992A-A5A0F357502A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D710811-640E-4DBE-992A-A5A0F357502A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D710811-640E-4DBE-992A-A5A0F357502A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D710811-640E-4DBE-992A-A5A0F357502A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DAC13A91-DCED-4932-8A22-0E6744623336}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAC13A91-DCED-4932-8A22-0E6744623336}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAC13A91-DCED-4932-8A22-0E6744623336}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAC13A91-DCED-4932-8A22-0E6744623336}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89D60734-E4C7-4083-9208-AF2686BB78F0}
+	EndGlobalSection
+EndGlobal
