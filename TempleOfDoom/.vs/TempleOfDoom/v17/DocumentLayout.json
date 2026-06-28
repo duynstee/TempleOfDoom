@@ -78,8 +78,7 @@
               "RelativeToolTip": "Domain\\Connection.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:57:11.028Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:57:11.028Z"
             },
             {
               "$type": "Document",
@@ -91,8 +90,7 @@
               "RelativeToolTip": "Domain\\Temple.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:54:20.991Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:54:20.991Z"
             },
             {
               "$type": "Document",
@@ -104,8 +102,7 @@
               "RelativeToolTip": "Domain\\PressurePlate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:50:13.282Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:50:13.282Z"
             },
             {
               "$type": "Document",
@@ -130,8 +127,7 @@
               "RelativeToolTip": "Domain\\DisappearingBoobyTrap.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:49:03.748Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:49:03.748Z"
             },
             {
               "$type": "Document",
@@ -143,8 +139,7 @@
               "RelativeToolTip": "Domain\\BoobyTrap.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:48:36.465Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:48:36.465Z"
             },
             {
               "$type": "Document",
@@ -156,8 +151,7 @@
               "RelativeToolTip": "Domain\\Key.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:46:45.644Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:46:45.644Z"
             },
             {
               "$type": "Document",
@@ -169,8 +163,7 @@
               "RelativeToolTip": "Domain\\Item.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:46:31.914Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:46:31.914Z"
             },
             {
               "$type": "Document",
@@ -182,8 +175,7 @@
               "RelativeToolTip": "Domain\\Room.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:08:14.462Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:08:14.462Z"
             },
             {
               "$type": "Document",
@@ -195,8 +187,7 @@
               "RelativeToolTip": "Domain\\Player.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAQwDEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:06:54.329Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:06:54.329Z"
             },
             {
               "$type": "Document",
@@ -208,34 +199,31 @@
               "RelativeToolTip": "Domain\\Direction.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T23:06:04.271Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T23:06:04.271Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "TempleOfDoom",
+              "Title": "TempleOfDoom.csproj",
               "DocumentMoniker": "C:\\Users\\olafd\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj",
               "RelativeDocumentMoniker": "TempleOfDoom\\TempleOfDoom.csproj",
               "ToolTip": "C:\\Users\\olafd\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom\\TempleOfDoom.csproj",
               "RelativeToolTip": "TempleOfDoom\\TempleOfDoom.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-18T22:32:39.759Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T22:32:39.759Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Domain",
+              "Title": "Domain.csproj",
               "DocumentMoniker": "C:\\Users\\olafd\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom\\Domain\\Domain.csproj",
               "RelativeDocumentMoniker": "Domain\\Domain.csproj",
               "ToolTip": "C:\\Users\\olafd\\Documents\\GitHub\\TempleOfDoom\\TempleOfDoom\\Domain\\Domain.csproj",
               "RelativeToolTip": "Domain\\Domain.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-18T22:32:37.66Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T22:32:37.66Z"
             },
             {
               "$type": "Document",
@@ -247,8 +235,7 @@
               "RelativeToolTip": "TempleOfDoom\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T22:32:04.38Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T22:32:04.38Z"
             }
           ]
         }

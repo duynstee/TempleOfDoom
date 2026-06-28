@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TempleOfDoom.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f93b21462d9da2c4f979481f7f099f369535edd4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+32b7f4a59b0b7a205734bcdf7415845d6a6054f7")]
 [assembly: System.Reflection.AssemblyProductAttribute("TempleOfDoom.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TempleOfDoom.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -44,6 +44,7 @@ public class Renderer : IGameObserver
 
         Console.WriteLine();
         Console.WriteLine($"Levens: {state.Player.GetLives()}   Stenen: {state.Player.GetStones()} / 5");
+        DrawLegend();
     }
 
     private void DrawWallOrDoor(int x, int y, int w, int h, Room room, Temple temple)
@@ -96,5 +97,20 @@ public class Renderer : IGameObserver
         Console.ForegroundColor = color;
         Console.Write(text);
         Console.ResetColor();
+    }
+
+    private void DrawLegend()
+    {
+        Console.WriteLine("Legenda:");
+        Write("X ", ConsoleColor.White); Console.WriteLine("= speler");
+        Write("S ", ConsoleColor.Yellow); Console.WriteLine("= sankara stone");
+        Write("K ", ConsoleColor.Red); Console.WriteLine("= sleutel (in kleur)");
+        Write("O ", ConsoleColor.DarkRed); Console.WriteLine("= boobytrap");
+        Write("@ ", ConsoleColor.DarkRed); Console.WriteLine("= verdwijnende boobytrap");
+        Write("T ", ConsoleColor.Cyan); Console.WriteLine("= drukplaat");
+        Write("# ", ConsoleColor.Yellow); Console.WriteLine("= muur");
+        Write("= ", ConsoleColor.Gray); Console.WriteLine("/ | = deur (in kleur)");
+        Write("\u22A5 ", ConsoleColor.Cyan); Console.WriteLine("= toggle-deur");
+        Write("\u2229 ", ConsoleColor.Magenta); Console.WriteLine("= closing gate");
     }
 }

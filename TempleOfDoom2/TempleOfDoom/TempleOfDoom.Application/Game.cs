@@ -1,7 +1,7 @@
 ﻿namespace TempleOfDoom.Application;
 using TempleOfDoom.Domain;
 
-public class Game
+public class Game : IGameMaster
 {
     private Temple _temple;
     private Player _player;
@@ -76,6 +76,14 @@ public class Game
         if (_player.GetStones() >= 5) { _isWon = true; _isRunning = false; }
     }
 
+    /// <summary>
+    /// Voegt een extra item toe aan de opgegeven kamer en stelt vervolgens
+    /// alle waarnemers op de hoogte. Onderdeel van de spelleider-interface
+    /// <see cref="IGameMaster"/>.
+    /// </summary>
+    /// <param name="roomId">Het id van de kamer waarin het item geplaatst wordt.</param>
+    /// <param name="item">Het toe te voegen item; null wordt genegeerd.</param>
+
     public void AddItem(int roomId, Item item)
     {
         if (item == null) return;
@@ -83,7 +91,15 @@ public class Game
         NotifySubscribers();
     }
 
+    /// <summary>
+    /// Abonneert een waarnemer (bijvoorbeeld de lokale renderer of een
+    /// netwerk-meekijker) op spelwijzigingen.
+    /// </summary>
     public void Subscribe(IGameObserver o) => _subscribers.Add(o);
+    
+    /// <summary>
+    /// Heft het abonnement van een waarnemer op.
+    /// </summary>
     public void Unsubscribe(IGameObserver o) => _subscribers.Remove(o);
 
     private void NotifySubscribers()

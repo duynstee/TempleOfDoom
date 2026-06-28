@@ -21,3 +21,15 @@ C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfD
 C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\refint\TempleOfDoom.Infrastructure.dll
 C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\TempleOfDoom.Infrastructure.pdb
 C:\Users\Olaf\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\ref\TempleOfDoom.Infrastructure.dll
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\bin\Debug\net8.0\TempleOfDoom.Infrastructure.deps.json
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\bin\Debug\net8.0\TempleOfDoom.Infrastructure.dll
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\bin\Debug\net8.0\TempleOfDoom.Infrastructure.pdb
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\TempleOfDoom.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\TempleOfDoom.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\TempleOfDoom.Infrastructure.AssemblyInfo.cs
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\TempleOfDoom.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\TempleOfDoom.Infrastructure.sourcelink.json
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\TempleOfDoom.Infrastructure.dll
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\refint\TempleOfDoom.Infrastructure.dll
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\TempleOfDoom.Infrastructure.pdb
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom2\TempleOfDoom\TempleOfDoom.Infrastructure\obj\Debug\net8.0\ref\TempleOfDoom.Infrastructure.dll

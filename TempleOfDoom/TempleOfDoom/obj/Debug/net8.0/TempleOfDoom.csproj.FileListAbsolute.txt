@@ -1,0 +1,15 @@
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\bin\Debug\net8.0\TempleOfDoom.exe
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\bin\Debug\net8.0\TempleOfDoom.deps.json
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\bin\Debug\net8.0\TempleOfDoom.runtimeconfig.json
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\bin\Debug\net8.0\TempleOfDoom.dll
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\bin\Debug\net8.0\TempleOfDoom.pdb
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\TempleOfDoom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\TempleOfDoom.AssemblyInfoInputs.cache
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\TempleOfDoom.AssemblyInfo.cs
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\TempleOfDoom.csproj.CoreCompileInputs.cache
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\TempleOfDoom.sourcelink.json
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\TempleOfDoom.dll
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\refint\TempleOfDoom.dll
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\TempleOfDoom.pdb
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\TempleOfDoom.genruntimeconfig.cache
+C:\Users\olafd\Documents\GitHub\TempleOfDoom\TempleOfDoom\TempleOfDoom\obj\Debug\net8.0\ref\TempleOfDoom.dll
